@@ -16,7 +16,7 @@
 
 Hi, I'm **Debananda Kuanr** – a passionate **Frontend Developer**, enthusiastic **B.Tech (AI & ML)** student, and lifelong learner who believes in building and growing through code.
 
-* 🎓 First-year B.Tech in CSE with Artificial Intelligence
+* 🎓 Second-year B.Tech in CSE with Artificial Intelligence
 * 🌐 Interested in building beautiful websites
 * 💻 Learning JavaScript, Core Java, and MySQL
 * ⚡ Exploring AI/ML and real-world project building
